@@ -5,7 +5,7 @@ metadata:
   labels:
     app: web-app
 spec:
-  replicas: 3
+  replicas: 1
   selector:
     matchLabels:
       app: web-app
@@ -16,7 +16,8 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:1.27
+          image: shahid1r/shahidnginx:v1
+
           ports:
             - containerPort: 80
           resources:
